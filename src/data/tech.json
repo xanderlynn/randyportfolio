@@ -1,35 +1,49 @@
 {
   "categories": [
     {
-      "title": "Mobile Development",
+      "title": "Programming Languages",
       "skills": [
-        { "name": "Flutter", "level": 3, "icon": "skill-icons:flutter-dark" },
-        { "name": "Dart", "level": 3, "icon": "skill-icons:dart-dark" },
-        { "name": "Kotlin", "level": 1, "icon": "skill-icons:kotlin-dark" }
+        { "name": "Java", "level": 3, "icon": "skill-icons:java-dark" },
+        { "name": "Python", "level": 3, "icon": "skill-icons:python-dark" },
+        { "name": "C#", "level": 2, "icon": "mdi:language-csharp" },
+        { "name": "UCI", "level": 3, "icon": "mdi:radar" }
       ]
     },
     {
-      "title": "Frontend",
+      "title": "Microsoft Power Platform",
       "skills": [
-        { "name": "Astro", "level": 2, "icon": "skill-icons:astro" },
-        { "name": "HTML", "level": 2, "icon": "skill-icons:html" },
-        { "name": "CSS", "level": 2, "icon": "skill-icons:css" },
-        { "name": "Tailwind CSS", "level": 1, "icon": "skill-icons:tailwindcss-dark" }
+        { "name": "Power Apps", "level": 3, "icon": "mdi:application" },
+        { "name": "Power Automate", "level": 3, "icon": "mdi:lightning-bolt" },
+        { "name": "Dataverse", "level": 3, "icon": "mdi:table" }
       ]
     },
     {
-      "title": "Backend",
+      "title": "Cloud & Azure",
       "skills": [
-        { "name": "FastAPI", "level": 2, "icon": "skill-icons:fastapi" },
-        { "name": "Python", "level": 2, "icon": "skill-icons:python-dark" },
-        { "name": "Firebase", "level": 3, "icon": "vscode-icons:file-type-firebase" }
+        { "name": "Azure", "level": 3, "icon": "skill-icons:azure-dark" },
+        { "name": "Azure DevOps", "level": 3, "icon": "mdi:microsoft-azure" },
+        { "name": "Azure Data Explorer", "level": 2, "icon": "mdi:chart-bar" },
+        { "name": "Cosmos DB", "level": 2, "icon": "mdi:database" },
+        { "name": "Azure SQL", "level": 2, "icon": "mdi:database-outline" },
+        { "name": "Service Fabric", "level": 2, "icon": "mdi:server" }
       ]
     },
     {
-      "title": "Database",
+      "title": "DevOps & Tools",
       "skills": [
-        { "name": "SQLite", "level": 3, "icon": "skill-icons:sqlite" },
-        { "name": "PostgreSQL", "level": 2, "icon": "skill-icons:postgresql-dark" }
+        { "name": "JIRA", "level": 3, "icon": "mdi:clipboard-check" },
+        { "name": "Confluence", "level": 2, "icon": "mdi:file-document" },
+        { "name": "Docker", "level": 2, "icon": "skill-icons:docker" },
+        { "name": "Git", "level": 3, "icon": "skill-icons:git" }
+      ]
+    },
+    {
+      "title": "Methodologies",
+      "skills": [
+        { "name": "Agile / Scrum", "level": 3, "icon": "mdi:refresh" },
+        { "name": "Scaled Agile (SAFe)", "level": 3, "icon": "mdi:sitemap" },
+        { "name": "Kanban", "level": 2, "icon": "mdi:cards" },
+        { "name": "OKR Planning", "level": 3, "icon": "mdi:bullseye-arrow" }
       ]
     }
   ]

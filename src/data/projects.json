@@ -1,20 +1,29 @@
 [
   {
-    "title": "Awesome Website",
-    "description": "A high-performance, SEO-optimized web application built with modern frameworks to showcase technical expertise.",
-    "images": ["astro-01.webp", "astro-02.jpeg"],
-    "tech": ["Astro", "Tailwind"],
+    "title": "LLM-Based Automated Judging System",
+    "description": "Designed a Large Language Model–based automated judging system enabling consistent, scalable evaluation of submissions. Reduced manual review time by 60% while improving scoring accuracy across multiple domains.",
+    "images": ["placeholder.jpeg"],
+    "tech": ["Python", "LLM", "AI", "Automation"],
     "platforms": ["web"],
-    "link": "https://astro.build/themes/details/career-portfolio-data-driven-astro-ssg/",
-    "category": "Published Website"
+    "link": "#",
+    "category": "AI System"
   },
   {
-    "title": "Demo Mobile App",
-    "description": "A high-performance mobile application built with modern frameworks to showcase technical expertise.",
-    "images": ["astro-02.jpeg", "#"],
-    "tech": ["Flutter", "Dart", "REST API"],
-    "platforms": ["apple-ios", "android"],
-    "link": "https://github.com/nbakh16/career-portfolio-template",
-    "category": "Hobby"
+    "title": "Cache: Service Bus Consumer",
+    "description": "Multi-threaded, multi-application-service-bus consumer written in Java that stores compressed information enabling post-mission debrief and analysis of distributed UCI systems.",
+    "images": ["placeholder.jpeg"],
+    "tech": ["Java", "Multi-threading", "Service Bus", "UCI"],
+    "platforms": ["web"],
+    "link": "#",
+    "category": "Defense System"
+  },
+  {
+    "title": "Interactive Learning Mission Planner",
+    "description": "Applied interactive learning to achieve 80% improvement in automated aircraft route creation. Architected a composable system through Service Oriented Architecture (SOA) design patterns with automated test event metrics.",
+    "images": ["placeholder.jpeg"],
+    "tech": ["Python", "Machine Learning", "SOA", "Pandas", "Matplotlib"],
+    "platforms": ["web"],
+    "link": "#",
+    "category": "Research"
   }
 ]
