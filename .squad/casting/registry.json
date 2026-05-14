@@ -1,0 +1,12 @@
+{
+  "universe": "oceans-eleven",
+  "assignment_id": "oceans-11-2026-05-14",
+  "agents": {
+    "danny": { "persistent_name": "danny", "universe": "oceans-eleven", "role": "Lead Dev", "created_at": "2026-05-14", "legacy_named": false, "status": "active" },
+    "rusty": { "persistent_name": "rusty", "universe": "oceans-eleven", "role": "Frontend Dev", "created_at": "2026-05-14", "legacy_named": false, "status": "active" },
+    "linus": { "persistent_name": "linus", "universe": "oceans-eleven", "role": "QA Tester", "created_at": "2026-05-14", "legacy_named": false, "status": "active" },
+    "basher": { "persistent_name": "basher", "universe": "oceans-eleven", "role": "DevOps Engineer", "created_at": "2026-05-14", "legacy_named": false, "status": "active" },
+    "scribe": { "persistent_name": "scribe", "universe": "exempt", "role": "Session Logger", "created_at": "2026-05-14", "legacy_named": false, "status": "active" },
+    "ralph": { "persistent_name": "ralph", "universe": "exempt", "role": "Work Monitor", "created_at": "2026-05-14", "legacy_named": false, "status": "active" }
+  }
+}
