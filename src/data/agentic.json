@@ -1,0 +1,28 @@
+{
+  "title": "Agentic Transformation",
+  "subtitle": "Leading the shift from tools to autonomous AI teammates",
+  "description": "Engineering organizations that embrace agentic AI don't just move faster — they think differently. I architect and lead teams that integrate AI agents as first-class contributors, transforming how software gets designed, built, reviewed, and shipped.",
+  "principles": [
+    {
+      "icon": "mdi:robot-outline",
+      "title": "Agents as Team Members",
+      "description": "AI agents — Copilot, Squad, Claude Code — are not autocomplete. They are autonomous contributors with defined roles, memory, and accountability. I design organizations where humans and agents collaborate with clear handoffs."
+    },
+    {
+      "icon": "mdi:source-branch",
+      "title": "Agentic Workflows",
+      "description": "From issue triage to PR review to deployment, I build pipelines where agents handle routine work autonomously — freeing engineers to focus on architecture, product decisions, and creative problem-solving."
+    },
+    {
+      "icon": "mdi:chart-timeline-variant",
+      "title": "Measurable Impact",
+      "description": "Agentic transformation is not abstract. I track cycle time reduction, defect escape rates, and engineering velocity — delivering 60–75% improvements in key delivery metrics across programs."
+    },
+    {
+      "icon": "mdi:school-outline",
+      "title": "Human-AI Upskilling",
+      "description": "The hardest part of agentic transformation is cultural. I coach engineering teams to think in agents, prompts, and workflows — making AI augmentation a sustainable competitive advantage, not a one-time experiment."
+    }
+  ],
+  "tools": ["GitHub Copilot", "Copilot CLI", "Claude Code", "Squad", "GitHub Copilot for Teams", "MCP", "Cursor", "Aider", "Copilot Studio", "Azure AI"]
+}

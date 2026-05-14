@@ -46,6 +46,28 @@
         { "name": "Kanban", "icon": "mdi:cards" },
         { "name": "OKR Planning", "icon": "mdi:bullseye-arrow" }
       ]
+    },
+    {
+      "title": "AI Agents & Agentic Tools",
+      "skills": [
+        { "name": "GitHub Copilot", "icon": "mdi:github" },
+        { "name": "Copilot CLI", "icon": "mdi:terminal" },
+        { "name": "Claude Code", "icon": "mdi:robot" },
+        { "name": "Squad (AI Teams)", "icon": "mdi:account-group" },
+        { "name": "GitHub Copilot for Teams", "icon": "mdi:microsoft-teams" },
+        { "name": "Cursor", "icon": "mdi:cursor-default" },
+        { "name": "Aider", "icon": "mdi:code-braces" }
+      ]
+    },
+    {
+      "title": "AI Engineering",
+      "skills": [
+        { "name": "Prompt Engineering", "icon": "mdi:text-box-edit" },
+        { "name": "LLM Integration", "icon": "mdi:brain" },
+        { "name": "MCP (Model Context Protocol)", "icon": "mdi:api" },
+        { "name": "RAG Pipelines", "icon": "mdi:database-search" },
+        { "name": "AI Workflow Automation", "icon": "mdi:robot-industrial" }
+      ]
     }
   ]
 }
