@@ -23,12 +23,4 @@
     "description": "Drove ADP digital transformation across a $1.2B line of business. Technical Author on 6 proposals resulting in $58M in acquisition. Achieved 75% defect capture rate improvement. Architected interoperability solutions for heterogeneous UAV and GCS systems across multiple classified programs.",
     "skills": ["Java", "Python", "C#", "UCI", "CI/CD", "Mission Systems", "System Engineering", "Program Management"]
   },
-  {
-    "company": "University of Illinois at Springfield",
-    "role": "B.S. Computer Science",
-    "period": "2002 - 2006",
-    "type": "Student",
-    "description": "Bachelor of Science in Computer Science.",
-    "skills": ["Computer Science", "Java", "C++", "OOP", "Problem Solving"]
-  }
 ]

@@ -3,48 +3,48 @@
     {
       "title": "Programming Languages",
       "skills": [
-        { "name": "Python", "level": 3, "icon": "skill-icons:python-dark" },
-        { "name": "C#", "level": 2, "icon": "mdi:language-csharp" },
-        { "name": "JavaScript", "level": 3, "icon": "skill-icons:javascript" }
+        { "name": "Python", "icon": "skill-icons:python-dark" },
+        { "name": "C#", "icon": "mdi:language-csharp" },
+        { "name": "JavaScript", "icon": "skill-icons:javascript" }
       ]
     },
     {
       "title": "Microsoft Power Platform",
       "skills": [
-        { "name": "Power Apps", "level": 3, "icon": "mdi:application" },
-        { "name": "Power Automate", "level": 3, "icon": "mdi:lightning-bolt" },
-        { "name": "Copilot Studio", "level": 3, "icon": "mdi:lightning-bolt" },
-        { "name": "Dataverse", "level": 3, "icon": "mdi:table" }
+        { "name": "Power Apps", "icon": "mdi:application" },
+        { "name": "Power Automate", "icon": "mdi:lightning-bolt" },
+        { "name": "Copilot Studio", "icon": "mdi:lightning-bolt" },
+        { "name": "Dataverse", "icon": "mdi:table" }
       ]
     },
     {
       "title": "Cloud & Azure",
       "skills": [
-        { "name": "Azure", "level": 3, "icon": "skill-icons:azure-dark" },
-        { "name": "Azure Data Explorer", "level": 2, "icon": "mdi:chart-bar" },
-        { "name": "Cosmos DB", "level": 2, "icon": "mdi:database" },
-        { "name": "Azure SQL", "level": 2, "icon": "mdi:database-outline" },
-        { "name": "Service Fabric", "level": 2, "icon": "mdi:server" }
+        { "name": "Azure", "icon": "skill-icons:azure-dark" },
+        { "name": "Azure Data Explorer", "icon": "mdi:chart-bar" },
+        { "name": "Cosmos DB", "icon": "mdi:database" },
+        { "name": "Azure SQL", "icon": "mdi:database-outline" },
+        { "name": "Service Fabric", "icon": "mdi:server" }
       ]
     },
     {
       "title": "DevOps & Tools",
       "skills": [
-        { "name": "JIRA", "level": 3, "icon": "mdi:clipboard-check" },
-        { "name": "Confluence", "level": 2, "icon": "mdi:file-document" },
-        { "name": "Docker", "level": 2, "icon": "skill-icons:docker" },
-        { "name": "Git", "level": 3, "icon": "skill-icons:git" },
-        { "name": "Azure DevOps", "level": 3, "icon": "mdi:microsoft-azure" },
-        { "name": "GitHub Actions", "level": 2, "icon": "mdi:github" }
+        { "name": "JIRA", "icon": "mdi:clipboard-check" },
+        { "name": "Confluence", "icon": "mdi:file-document" },
+        { "name": "Docker", "icon": "skill-icons:docker" },
+        { "name": "Git", "icon": "skill-icons:git" },
+        { "name": "Azure DevOps", "icon": "mdi:microsoft-azure" },
+        { "name": "GitHub Actions", "icon": "mdi:github" }
       ]
     },
     {
       "title": "Methodologies",
       "skills": [
-        { "name": "Agile / Scrum", "level": 3, "icon": "mdi:refresh" },
-        { "name": "Scaled Agile (SAFe)", "level": 3, "icon": "mdi:sitemap" },
-        { "name": "Kanban", "level": 2, "icon": "mdi:cards" },
-        { "name": "OKR Planning", "level": 3, "icon": "mdi:bullseye-arrow" }
+        { "name": "Agile / Scrum", "icon": "mdi:refresh" },
+        { "name": "Scaled Agile (SAFe)", "icon": "mdi:sitemap" },
+        { "name": "Kanban", "icon": "mdi:cards" },
+        { "name": "OKR Planning", "icon": "mdi:bullseye-arrow" }
       ]
     }
   ]
