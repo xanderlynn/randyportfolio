@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "🎭 Running E2E tests before push..."
+npx playwright test --project=chromium
+if [ $? -ne 0 ]; then
+  echo ""
+  echo "❌ E2E tests failed. Push aborted."
+  echo "   Run 'npm run test:e2e' to see full results."
+  echo "   Run 'npm run test:e2e:ui' for interactive debugging."
+  exit 1
+fi
+echo "✅ E2E tests passed."
