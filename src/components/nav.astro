@@ -101,7 +101,7 @@ const navItems: NavItem[] = [
       backdrop-filter 0.4s ease,
       border-radius 0.4s ease,
       border-color 0.4s ease,
-      width 0.4s ease;
+      padding 0.4s ease;
   }
 
    nav.scrolling {
@@ -223,16 +223,16 @@ const navItems: NavItem[] = [
       const scrollProgress = Math.min(window.scrollY / maxScroll, 1);
       const easeProgress = 1 - Math.pow(1 - scrollProgress, 4);
 
-      const minWidth = 620;
-      const maxWidth = window.innerWidth * 0.8;
-      const currentWidth = maxWidth - (maxWidth - minWidth) * easeProgress;
-
       if (window.innerWidth >= 768) {
-        nav?.style.setProperty("width", `${currentWidth}px`);
+        const maxPadding = 48;
+        const currentPadding = Math.round(maxPadding * easeProgress);
+        nav?.style.setProperty("padding-left", `${currentPadding}px`);
+        nav?.style.setProperty("padding-right", `${currentPadding}px`);
       }
     } else {
       nav?.classList.remove("scrolling");
-      // nav?.style.setProperty("width", "80%");
+      nav?.style.setProperty("padding-left", "0px");
+      nav?.style.setProperty("padding-right", "0px");
     }
     if (window.innerWidth < 768) {
       // Small buffer (e.g. 10px) to prevent accidental hiding on "jittery" scrolls
