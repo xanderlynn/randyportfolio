@@ -15,11 +15,6 @@
       "name": "LinkedIn",
       "url": "https://linkedin.com/in/randytatham",
       "icon": "mdi:linkedin"
-    },
-    {
-      "name": "Email",
-      "url": "mailto:randall.tatham@gmail.com",
-      "icon": "mdi:email"
     }
   ]
 }
