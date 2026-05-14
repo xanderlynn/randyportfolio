@@ -3,10 +3,9 @@
     {
       "title": "Programming Languages",
       "skills": [
-        { "name": "Java", "level": 3, "icon": "skill-icons:java-dark" },
         { "name": "Python", "level": 3, "icon": "skill-icons:python-dark" },
         { "name": "C#", "level": 2, "icon": "mdi:language-csharp" },
-        { "name": "UCI", "level": 3, "icon": "mdi:radar" }
+        { "name": "JavaScript", "level": 3, "icon": "skill-icons:javascript" }
       ]
     },
     {
@@ -14,6 +13,7 @@
       "skills": [
         { "name": "Power Apps", "level": 3, "icon": "mdi:application" },
         { "name": "Power Automate", "level": 3, "icon": "mdi:lightning-bolt" },
+        { "name": "Copilot Studio", "level": 3, "icon": "mdi:lightning-bolt" },
         { "name": "Dataverse", "level": 3, "icon": "mdi:table" }
       ]
     },
@@ -21,7 +21,6 @@
       "title": "Cloud & Azure",
       "skills": [
         { "name": "Azure", "level": 3, "icon": "skill-icons:azure-dark" },
-        { "name": "Azure DevOps", "level": 3, "icon": "mdi:microsoft-azure" },
         { "name": "Azure Data Explorer", "level": 2, "icon": "mdi:chart-bar" },
         { "name": "Cosmos DB", "level": 2, "icon": "mdi:database" },
         { "name": "Azure SQL", "level": 2, "icon": "mdi:database-outline" },
@@ -34,7 +33,9 @@
         { "name": "JIRA", "level": 3, "icon": "mdi:clipboard-check" },
         { "name": "Confluence", "level": 2, "icon": "mdi:file-document" },
         { "name": "Docker", "level": 2, "icon": "skill-icons:docker" },
-        { "name": "Git", "level": 3, "icon": "skill-icons:git" }
+        { "name": "Git", "level": 3, "icon": "skill-icons:git" },
+        { "name": "Azure DevOps", "level": 3, "icon": "mdi:microsoft-azure" },
+        { "name": "GitHub Actions", "level": 2, "icon": "mdi:github" }
       ]
     },
     {
