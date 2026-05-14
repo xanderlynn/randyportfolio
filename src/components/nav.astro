@@ -101,6 +101,7 @@ const navItems: NavItem[] = [
       backdrop-filter 0.4s ease,
       border-radius 0.4s ease,
       border-color 0.4s ease,
+      width 0.4s ease,
       padding 0.4s ease;
   }
 
@@ -224,15 +225,29 @@ const navItems: NavItem[] = [
       const easeProgress = 1 - Math.pow(1 - scrollProgress, 4);
 
       if (window.innerWidth >= 768) {
-        const maxPadding = 48;
+        // Measure actual content width so the minimum is always content-safe
+        const ul = nav?.querySelector('ul');
+        const contentMinWidth = ul ? (ul as HTMLElement).scrollWidth + 64 : 600;
+
+        const maxWidth = window.innerWidth * 0.8;
+        // Never shrink below the content's natural width + 64px padding buffer
+        const minWidth = Math.max(contentMinWidth, maxWidth * 0.6);
+        const currentWidth = maxWidth - (maxWidth - minWidth) * easeProgress;
+        nav?.style.setProperty("width", `${Math.round(currentWidth)}px`);
+
+        // Extra padding inset so text never touches the pill wall
+        const maxPadding = 24;
         const currentPadding = Math.round(maxPadding * easeProgress);
         nav?.style.setProperty("padding-left", `${currentPadding}px`);
         nav?.style.setProperty("padding-right", `${currentPadding}px`);
       }
     } else {
       nav?.classList.remove("scrolling");
-      nav?.style.setProperty("padding-left", "0px");
-      nav?.style.setProperty("padding-right", "0px");
+      if (window.innerWidth >= 768) {
+        nav?.style.removeProperty("width");
+        nav?.style.setProperty("padding-left", "0px");
+        nav?.style.setProperty("padding-right", "0px");
+      }
     }
     if (window.innerWidth < 768) {
       // Small buffer (e.g. 10px) to prevent accidental hiding on "jittery" scrolls
