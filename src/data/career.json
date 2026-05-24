@@ -1,19 +1,43 @@
 [
   {
+    "company": "Microsoft",
+    "role": "Director, Foundations Geo Expansion & AI Transformation",
+    "period": "April 2026 - Present",
+    "type": "Full time",
+    "bullets": [
+      "Managing an 11-person engineering organization driving strategic planning and cross-functional coordination.",
+      "Led OKR creation and quarterly planning cycles.",
+      "Designed a Large Language Model–based automated judging system reducing manual review time by 60% while improving scoring accuracy."
+    ],
+    "skills": [
+      "Engineering Leadership",
+      "LLM / AI",
+      "OKR Planning",
+      "IL6",
+      "Cleared"
+    ]
+  },
+  {
     "company": "SynthBee",
     "role": "Director of Core Platform & Services",
-    "period": "Jan 2026 - Present",
+    "period": "Jan 2026 - April 2026",
     "type": "Startup",
     "bullets": [
-      "Manage an 11-person engineering organization driving strategic planning and cross-functional coordination.",
+      "Managed an 11-person engineering organization driving strategic planning and cross-functional coordination.",
       "Led OKR creation and quarterly planning cycles.",
       "Designed an LLM-based automated judging system reducing manual review time by 60% while improving scoring accuracy."
     ],
-    "skills": ["Engineering Leadership", "LLM / AI", "OKR Planning", "Strategic Planning", "Python"]
+    "skills": [
+      "Engineering Leadership",
+      "LLM / AI",
+      "OKR Planning",
+      "Strategic Planning",
+      "Python"
+    ]
   },
   {
     "company": "Microsoft",
-    "role": "Power Platform Principal Group Engineering Manager",
+    "role": "Power Platform Principal Engineering Manager",
     "period": "Feb 2022 - Jan 2026",
     "type": "Full time",
     "bullets": [
@@ -21,7 +45,14 @@
       "Achieved 54% improved service parity across public and air-gapped clouds.",
       "Drove a 70% improvement in software delivery timelines through Runbook development."
     ],
-    "skills": ["Power Automate", "Power Apps", "Dataverse", "Azure", "Air-gapped Clouds", "Engineering Management"]
+    "skills": [
+      "Power Automate",
+      "Power Apps",
+      "Dataverse",
+      "Azure",
+      "Air-gapped Clouds",
+      "Engineering Management"
+    ]
   },
   {
     "company": "Lockheed Martin",
@@ -32,8 +63,18 @@
       "Drove ADP digital transformation across a $1.2B line of business.",
       "Technical Author on 6 proposals resulting in $58M in acquisition.",
       "Achieved 75% defect capture rate improvement.",
-      "Architected interoperability solutions for heterogeneous UAV and GCS systems across multiple classified programs."
+      "Architected interoperability solutions for heterogeneous UAV and GCS systems across multiple classified programs.",
+      "…and approximately 847 other things that would require security clearance to explain. 🔒"
     ],
-    "skills": ["Java", "Python", "C#", "UCI", "CI/CD", "Mission Systems", "System Engineering", "Program Management"]
+    "skills": [
+      "Java",
+      "Python",
+      "C#",
+      "UCI",
+      "CI/CD",
+      "Mission Systems",
+      "System Engineering",
+      "Program Management"
+    ]
   }
 ]
